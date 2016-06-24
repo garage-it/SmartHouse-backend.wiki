@@ -1,14 +1,19 @@
+If you need to set up environment variables - just copy ```.env.example``` to ```.env``` and feel free to set up
+
+By default (without copying) will be work in ENV_CONFIG=default (all settings as in ```.env.example```)
+
+The ```.env.example``` looks like
 ```sh
-# NODE_ENV
+# ENV_CONFIG
 # can be:
-# development - set up in development mode (localhost:3000) and connect with a local mqtt broker, uses by default
-# cloud - set up in development mode (localhost:3000) and connect with a cloud mqtt broker
-# heroku - set up to our heroku api application
-NODE_ENV=development
+# development - set up on localhost:3000 with local mongo and local MQTT, uses by default
+# heroku - set up to our heroku application
+# cloud - For testing only. Set up to MQTT cloud test account
+ENV_CONFIG = development
 
 # It's optional parameters, which can be used when NODE_ENV=heroku to set mongodb url and mqtt settings flexible
-
 MONGO=<it's you cloud mongodb>
+PORT='3000'
 MQTT_PORT=<it's you mqtt port>
 MQTT_HOST_NAME=<it's you mqtt host name>
 MQTT_USER_NAME=<it's you mqtt user name>
