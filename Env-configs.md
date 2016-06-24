@@ -9,6 +9,7 @@ The ```.env.example``` looks like
 # development - set up on localhost:3000 with local mongo and local MQTT, uses by default
 # heroku - set up to our heroku application
 # cloud - For testing only. Set up to MQTT cloud test account
+# test - It's config use for just for testing
 ENV_CONFIG = development
 
 # It's optional parameters, which can be used when NODE_ENV=heroku to set mongodb url and mqtt settings flexible
